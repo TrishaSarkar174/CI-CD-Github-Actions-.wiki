@@ -9,3 +9,10 @@ Continuous Integration (CI) is a software development practice where code change
 ## Project Structure
 Your project should have the following structure:
 
+<p align="center">
+  <a>
+    <img src="Images/projectStructure.PNG" alt="Project Structure" width="300"/>
+  </a>
+</p>
+
+
