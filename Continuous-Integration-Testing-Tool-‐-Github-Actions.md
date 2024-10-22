@@ -196,30 +196,16 @@ Once you've pushed your changes to the main branch, GitHub Actions will automati
 ---
 ## Disadvantages of GitHub Actions
 
-While **GitHub Actions** is a powerful and flexible CI/CD tool, it does have some drawbacks that users should be aware of:
+- **Limited Free Minutes for Private Repositories**: GitHub Actions provides only 2,000 minutes/month for private repositories, which may not be sufficient for projects with heavy CI/CD usage.
 
-### 1. Limited for Private Repositories
+- **Complexity for Advanced Workflows**: Managing complex workflows with multiple jobs and conditional logic can become challenging, especially without detailed documentation.
 
-- **Free-Tier Limitations**: GitHub Actions offers limited free-tier minutes for **private repositories** compared to other CI platforms. This can be a concern for teams or individuals working on private projects who need to run multiple tests, builds, or deploys regularly.
+- **Lack of Advanced Analytics**: Compared to CI platforms like CircleCI, GitHub Actions does not provide detailed build insights or performance analytics.
 
-- **Cost Consideration**: Once the free-tier minutes are exhausted, you will be charged based on the amount of usage, which can lead to additional costs depending on the frequency and size of your CI workflows.
+- **Slower Support Response**: Official GitHub support can be slow, making it harder to resolve issues quickly compared to CI platforms with dedicated support teams.
 
-  **Comparison with Other Platforms**:
-  - **CircleCI** and **Semaphore** provide more generous or flexible free-tier usage for private repositories, making them potentially more cost-effective for teams with extensive private workflows.
-
-### 2. Complex Workflows
-
-- **Workflow Complexity**: While GitHub Actions is designed to be intuitive for simple workflows, more **complex workflows** can be challenging to implement, especially if you require multiple jobs, environments, and conditional logic.
-
-- **Documentation Gaps**: For very advanced use cases, the documentation for GitHub Actions might not be as detailed as other CI/CD platforms. This could lead to difficulties when trying to implement sophisticated workflows, requiring users to spend more time troubleshooting and experimenting with custom solutions.
-
-  **Workaround**:
-  - Users may need to rely on community-driven examples and guides or experiment extensively to develop complex workflows.
-  - For advanced workflows, **CircleCI** and **Semaphore** are often considered to have better support and documentation, making it easier to configure and manage complex pipelines.
-
+- **Learning Curve for YAML Configurations**: YAML-based workflow files, though flexible, can be hard to set up for beginners, especially for advanced configurations.
 ---
-
-Despite these disadvantages, **GitHub Actions** remains a strong choice for many developers due to its tight integration with GitHub, flexibility, and ease of use for straightforward workflows.
 
 
 ## CI/CD Tools Comparison: GitHub Actions vs CircleCI vs Semaphore
