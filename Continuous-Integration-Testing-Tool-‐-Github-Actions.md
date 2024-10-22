@@ -178,11 +178,12 @@ Once you've pushed your changes to the main branch, GitHub Actions will automati
 
 ### Advantages of Github Actions
 
-** 1. Tightly integrated with GitHub**: Easy setup and workflow creation within the GitHub ecosystem.
-** 2. No external tools needed**: Unlike CircleCI or Semaphore, you don’t need to rely on third-party CI tools.
-** 3. Free for public repositories**: GitHub Actions offers generous free-tier minutes for open-source projects.
-** 4. Parallel workflows**: Supports running multiple jobs (like tests) simultaneously.
+**1. Tightly integrated with GitHub**: Easy setup and workflow creation within the GitHub ecosystem.
+**2. No external tools needed**: Unlike CircleCI or Semaphore, you don’t need to rely on third-party CI tools.
+**3. Free for public repositories**: GitHub Actions offers generous free-tier minutes for open-source projects.
+**4. Parallel workflows**: Supports running multiple jobs (like tests) simultaneously.
 
+---
 ## Disadvantages of GitHub Actions
 
 While **GitHub Actions** is a powerful and flexible CI/CD tool, it does have some drawbacks that users should be aware of:
