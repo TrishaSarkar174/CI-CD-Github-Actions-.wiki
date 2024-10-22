@@ -1,5 +1,12 @@
 # GitHub Actions CI Setup for JavaScript Project
 
+<p align="center">
+  <a>
+    <img src=" Images/githubAction.PNG" alt="test Module  " width="500"/>
+  </a>
+</p>
+
+### **Author**: **Trisha Sarkar**
 ## What is GitHub Actions?
 GitHub Actions is an automation tool integrated with GitHub that allows you to build, test, and deploy code automatically based on events like pushes or pull requests. It is perfect for setting up Continuous Integration (CI) and Continuous Deployment (CD) pipelines.
 
@@ -16,7 +23,7 @@ Continuous Integration (CI) is a software development practice where code change
 
 <p align="center">
   <a>
-    <img src=" Images/navigateToProjectDirectory.PNG" alt="Navigate to Project Directory" width="300"/>
+    <img src=" Images/navigateToProjectDirectory.PNG" alt="Navigate to Project Directory" width="500"/>
   </a>
 </p>
 
@@ -24,7 +31,7 @@ Continuous Integration (CI) is a software development practice where code change
 
 <p align="center">
   <a>
-    <img src=" Images/npmInstall.PNG" alt="npm install" width="300"/>
+    <img src=" Images/npmInstall.PNG" alt="npm install" width="500"/>
   </a>
 </p>
 
@@ -32,7 +39,7 @@ Continuous Integration (CI) is a software development practice where code change
 
 <p align="center">
   <a>
-    <img src=" Images/jestInstall.PNG" alt="Install jest" width="300"/>
+    <img src=" Images/jestInstall.PNG" alt="Install jest" width="500"/>
   </a>
 </p>
 
@@ -42,7 +49,7 @@ Your project should have the following structure:
 
 <p align="center">
   <a>
-    <img src=" Images/projectStructure.PNG" alt="Project Structure" width="300"/>
+    <img src=" Images/projectStructure.PNG" alt="Project Structure" width="500"/>
   </a>
 </p>
 
@@ -62,7 +69,7 @@ You need to create three JavaScript module files: `module1.js`, `module2.js`, an
 
 <p align="center">
   <a>
-    <img src=" Images/module1JS.PNG" alt="module1.js" width="300"/>
+    <img src=" Images/module1JS.PNG" alt="module1.js" width="500"/>
   </a>
 </p>
 
@@ -70,7 +77,7 @@ You need to create three JavaScript module files: `module1.js`, `module2.js`, an
 
 <p align="center">
   <a>
-    <img src=" Images/module2JS.PNG" alt="module2.js" width="300"/>
+    <img src=" Images/module2JS.PNG" alt="module2.js" width="500"/>
   </a>
 </p>
 
@@ -78,7 +85,7 @@ You need to create three JavaScript module files: `module1.js`, `module2.js`, an
 
 <p align="center">
   <a>
-    <img src=" Images/module3JS.PNG" alt="module3.js" width="300"/>
+    <img src=" Images/module3JS.PNG" alt="module3.js" width="500"/>
   </a>
 </p>
 
@@ -90,7 +97,7 @@ Next, create the test files in the tests/ directory to ensure each module works 
 
 <p align="center">
   <a>
-    <img src=" Images/module1TestJS.PNG" alt="tests/module1.test.js" width="300"/>
+    <img src=" Images/module1TestJS.PNG" alt="tests/module1.test.js" width="500"/>
   </a>
 </p>
 
@@ -98,7 +105,7 @@ Next, create the test files in the tests/ directory to ensure each module works 
 
 <p align="center">
   <a>
-    <img src=" Images/module2TestJS.PNG" alt="tests/module2.test.js" width="300"/>
+    <img src=" Images/module2TestJS.PNG" alt="tests/module2.test.js" width="500"/>
   </a>
 </p>
 
@@ -106,7 +113,7 @@ Next, create the test files in the tests/ directory to ensure each module works 
 
 <p align="center">
   <a>
-    <img src=" Images/module3TestJS.PNG" alt="tests/module3.test.js" width="300"/>
+    <img src=" Images/module3TestJS.PNG" alt="tests/module3.test.js" width="500"/>
   </a>
 </p>
 
@@ -116,7 +123,7 @@ Make sure your package.json contains the necessary scripts to run each module's 
 
 <p align="center">
   <a>
-    <img src=" Images/packageJSON.PNG" alt="package.json" width="300"/>
+    <img src=" Images/packageJSON.PNG" alt="package.json" width="500"/>
   </a>
 </p>
 
@@ -126,7 +133,7 @@ Create the GitHub Actions configuration file to set up continuous integration. T
 
 <p align="center">
   <a>
-    <img src=" Images/ciYML.PNG" alt="ci.yml " width="300"/>
+    <img src=" Images/ciYML.PNG" alt="ci.yml " width="500"/>
   </a>
 </p>
 
@@ -136,7 +143,7 @@ Create the GitHub Actions configuration file to set up continuous integration. T
 
 <p align="center">
   <a>
-    <img src=" Images/outputTestModule1.PNG" alt="test Module 1 " width="300"/>
+    <img src=" Images/outputTestModule1.PNG" alt="test Module 1 " width="500"/>
   </a>
 </p>
 
@@ -144,7 +151,7 @@ Create the GitHub Actions configuration file to set up continuous integration. T
 
 <p align="center">
   <a>
-    <img src=" Images/outputTestModule2.PNG" alt="test Module 2 " width="300"/>
+    <img src=" Images/outputTestModule2.PNG" alt="test Module 2 " width="500"/>
   </a>
 </p>
 
@@ -152,7 +159,7 @@ Create the GitHub Actions configuration file to set up continuous integration. T
 
 <p align="center">
   <a>
-    <img src=" Images/outputTestModule3.PNG" alt="test Module 3 " width="300"/>
+    <img src=" Images/outputTestModule3.PNG" alt="test Module 3 " width="500"/>
   </a>
 </p>
 
@@ -160,7 +167,7 @@ Create the GitHub Actions configuration file to set up continuous integration. T
 
 <p align="center">
   <a>
-    <img src=" Images/outputTestModule.PNG" alt="test Module  " width="300"/>
+    <img src=" Images/outputTestModule.PNG" alt="test Module  " width="500"/>
   </a>
 </p>
 
@@ -170,7 +177,7 @@ Once you've pushed your changes to the main branch, GitHub Actions will automati
 
 <p align="center">
   <a>
-    <img src=" Images/gitoutputTest.PNG" alt="Git Output test Module  " width="300"/>
+    <img src=" Images/gitoutputTest.PNG" alt="Git Output test Module  " width="500"/>
   </a>
 </p>
 
