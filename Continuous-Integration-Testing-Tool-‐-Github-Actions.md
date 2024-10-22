@@ -2,7 +2,7 @@
 
 <p align="center">
   <a>
-    <img src=" Images/githubAction.PNG" alt="github action  " width="500"/>
+    <img src=" Images/githubAction.PNG" alt="github action  " width="300"/>
   </a>
 </p>
 
