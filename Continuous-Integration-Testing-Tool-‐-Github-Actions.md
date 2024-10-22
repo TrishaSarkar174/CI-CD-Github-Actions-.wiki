@@ -62,7 +62,7 @@ You need to create three JavaScript module files: `module1.js`, `module2.js`, an
 
 <p align="center">
   <a>
-    <img src=" Images/projectStructure.PNG" alt="module1.js" width="300"/>
+    <img src=" Images/module1JS.PNG" alt="module1.js" width="300"/>
   </a>
 </p>
 
@@ -70,7 +70,7 @@ You need to create three JavaScript module files: `module1.js`, `module2.js`, an
 
 <p align="center">
   <a>
-    <img src=" Images/projectStructure.PNG" alt="module2.js" width="300"/>
+    <img src=" Images/module2JS.PNG" alt="module2.js" width="300"/>
   </a>
 </p>
 
@@ -78,7 +78,7 @@ You need to create three JavaScript module files: `module1.js`, `module2.js`, an
 
 <p align="center">
   <a>
-    <img src=" Images/projectStructure.PNG" alt="module3.js" width="300"/>
+    <img src=" Images/module3JS.PNG" alt="module3.js" width="300"/>
   </a>
 </p>
 
@@ -90,7 +90,7 @@ Next, create the test files in the tests/ directory to ensure each module works 
 
 <p align="center">
   <a>
-    <img src=" Images/projectStructure.PNG" alt="tests/module1.test.js" width="300"/>
+    <img src=" Images/module1TestJS.PNG" alt="tests/module1.test.js" width="300"/>
   </a>
 </p>
 
@@ -98,7 +98,7 @@ Next, create the test files in the tests/ directory to ensure each module works 
 
 <p align="center">
   <a>
-    <img src=" Images/projectStructure.PNG" alt="tests/module2.test.js" width="300"/>
+    <img src=" Images/module2TestJS.PNG" alt="tests/module2.test.js" width="300"/>
   </a>
 </p>
 
@@ -106,7 +106,7 @@ Next, create the test files in the tests/ directory to ensure each module works 
 
 <p align="center">
   <a>
-    <img src=" Images/projectStructure.PNG" alt="tests/module3.test.js" width="300"/>
+    <img src=" Images/module3TestJS.PNG" alt="tests/module3.test.js" width="300"/>
   </a>
 </p>
 
@@ -116,7 +116,7 @@ Make sure your package.json contains the necessary scripts to run each module's 
 
 <p align="center">
   <a>
-    <img src=" Images/projectStructure.PNG" alt="package.json" width="300"/>
+    <img src=" Images/packageJSON.PNG" alt="package.json" width="300"/>
   </a>
 </p>
 
@@ -126,7 +126,7 @@ Create the GitHub Actions configuration file to set up continuous integration. T
 
 <p align="center">
   <a>
-    <img src=" Images/projectStructure.PNG" alt="ci.yml " width="300"/>
+    <img src=" Images/ciYML.PNG" alt="ci.yml " width="300"/>
   </a>
 </p>
 
@@ -179,8 +179,11 @@ Once you've pushed your changes to the main branch, GitHub Actions will automati
 ### Advantages of Github Actions
 
 **1. Tightly integrated with GitHub**: Easy setup and workflow creation within the GitHub ecosystem.
+
 **2. No external tools needed**: Unlike CircleCI or Semaphore, you don’t need to rely on third-party CI tools.
+
 **3. Free for public repositories**: GitHub Actions offers generous free-tier minutes for open-source projects.
+
 **4. Parallel workflows**: Supports running multiple jobs (like tests) simultaneously.
 
 ---
