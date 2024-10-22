@@ -119,3 +119,13 @@ Make sure your package.json contains the necessary scripts to run each module's 
     <img src=" Images/projectStructure.PNG" alt="package.json" width="300"/>
   </a>
 </p>
+
+## 5. Set Up GitHub Actions for CI
+
+Create the GitHub Actions configuration file to set up continuous integration. The file is located at .github/workflows/ci.yml.
+
+<p align="center">
+  <a>
+    <img src=" Images/projectStructure.PNG" alt="ci.yml " width="300"/>
+  </a>
+</p>
